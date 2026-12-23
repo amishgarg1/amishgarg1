@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" width="400" height="190" role="img" aria-label="MineSafe: sensors on a mine slope raise an early warning before rock falls">
+<title>MineSafe: sensors on a mine slope raise an early warning before rock falls</title>
+<style>
+@keyframes ring{0%{transform:scale(1);opacity:1}70%,100%{transform:scale(3);opacity:0}}
+@keyframes slip{to{stroke-dashoffset:-52}}
+@keyframes warn{0%,25%{opacity:.2}35%,90%{opacity:1}100%{opacity:.2}}
+@keyframes rock{0%,45%{transform:none;opacity:1}72%{transform:translate(52px,31px) rotate(200deg);opacity:1}88%{transform:translate(104px,31px) rotate(400deg);opacity:1}96%,100%{transform:translate(104px,31px) rotate(400deg);opacity:0}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+.slip{animation:slip 3s linear infinite}.warn{animation:warn 6s ease-in-out infinite}
+.rock{transform-box:fill-box;transform-origin:center;animation:rock 6s ease-in infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="399" height="189" rx="10" fill="#fdf6f2" stroke="#e3d5cd"/>
+<path d="M1 52 L88 52 L116 84 L168 84 L196 116 L248 116 L276 148 L399 148 V179.5 A9.5 9.5 0 0 1 389.5 189 H10.5 A9.5 9.5 0 0 1 1 179.5 Z" fill="#f1ebe7"/>
+<polyline points="1,52 88,52 116,84 168,84 196,116 248,116 276,148 399,148" fill="none" stroke="#59636e" stroke-width="2"/>
+<path class="slip" d="M66 52 C84 122 180 166 276 148" fill="none" stroke="#c4513c" stroke-width="2.5" stroke-dasharray="7 6"/>
+<circle class="ring" cx="60" cy="52" r="7" fill="none" stroke="#a86f00" stroke-width="2" style="animation-delay:0.0s"/><circle cx="60" cy="52" r="5" fill="#a86f00"/>
+<circle class="ring" cx="142" cy="84" r="7" fill="none" stroke="#a86f00" stroke-width="2" style="animation-delay:0.5s"/><circle cx="142" cy="84" r="5" fill="#a86f00"/>
+<circle class="ring" cx="206" cy="116" r="7" fill="none" stroke="#a86f00" stroke-width="2" style="animation-delay:1.0s"/><circle cx="206" cy="116" r="5" fill="#a86f00"/>
+<g class="rock"><path d="M226 98 l9 -5 8 5 1 9 -8 6 -9 -4z" fill="#cf5f4a"/></g>
+<text x="378" y="36" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#59636e">slope risk</text>
+<g class="warn"><text x="378" y="56" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#c4513c">early warning</text></g>
+</svg>

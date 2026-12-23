@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" width="400" height="190" role="img" aria-label="EmergencyConnect: one request reaches hospitals, blood banks, pharmacies and volunteers">
+<title>EmergencyConnect: one request reaches hospitals, blood banks, pharmacies and volunteers</title>
+<style>
+@keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+@keyframes beat{0%,30%,100%{transform:scale(1)}10%{transform:scale(1.12)}20%{transform:scale(.97)}}
+@keyframes ray{0%{stroke-dashoffset:100}18%,60%{stroke-dashoffset:0;opacity:1}75%,100%{stroke-dashoffset:0;opacity:0}}
+.ring,.beat{transform-box:fill-box;transform-origin:center}.ring{animation:ring 2.4s ease-out infinite}.beat{animation:beat 1.2s ease-in-out infinite}
+.ray{stroke-dasharray:100;animation:ray 3.6s ease-out infinite backwards}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="399" height="189" rx="10" fill="#fdf6f2" stroke="#e3d5cd"/>
+<line x1="200" y1="95" x2="106" y2="48" stroke="#e3d5cd" stroke-width="2"/>
+<line class="ray" pathLength="100" x1="200" y1="95" x2="106" y2="48" stroke="#13796a" stroke-width="2.5" style="animation-delay:0.0s"/>
+<circle cx="106" cy="48" r="6" fill="#13796a"/>
+<text x="92" y="52.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#1f2328">hospital</text>
+<line x1="200" y1="95" x2="106" y2="142" stroke="#e3d5cd" stroke-width="2"/>
+<line class="ray" pathLength="100" x1="200" y1="95" x2="106" y2="142" stroke="#13796a" stroke-width="2.5" style="animation-delay:0.9s"/>
+<circle cx="106" cy="142" r="6" fill="#13796a"/>
+<text x="92" y="146.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#1f2328">blood bank</text>
+<line x1="200" y1="95" x2="294" y2="48" stroke="#e3d5cd" stroke-width="2"/>
+<line class="ray" pathLength="100" x1="200" y1="95" x2="294" y2="48" stroke="#13796a" stroke-width="2.5" style="animation-delay:1.8s"/>
+<circle cx="294" cy="48" r="6" fill="#13796a"/>
+<text x="308" y="52.5" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#1f2328">pharmacy</text>
+<line x1="200" y1="95" x2="294" y2="142" stroke="#e3d5cd" stroke-width="2"/>
+<line class="ray" pathLength="100" x1="200" y1="95" x2="294" y2="142" stroke="#13796a" stroke-width="2.5" style="animation-delay:2.7s"/>
+<circle cx="294" cy="142" r="6" fill="#13796a"/>
+<text x="308" y="146.5" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#1f2328">volunteer</text>
+<circle class="ring" cx="200" cy="95" r="20" fill="none" stroke="#c4513c" stroke-width="2" style="animation-delay:0.0s"/>
+<circle class="ring" cx="200" cy="95" r="20" fill="none" stroke="#c4513c" stroke-width="2" style="animation-delay:1.2s"/>
+<g class="beat"><circle cx="200" cy="95" r="20" fill="#c4513c"/><path d="M200 86v18M191 95h18" stroke="#fdf6f2" stroke-width="5" stroke-linecap="round"/></g>
+</svg>

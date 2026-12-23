@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" width="400" height="190" role="img" aria-label="AI Loan Advisory Agent: each answer line is cited back to the bank policy">
+<title>AI Loan Advisory Agent: each answer line is cited back to the bank policy</title>
+<style>
+@keyframes hl{0%{opacity:0}8%,88%{opacity:1}96%,100%{opacity:0}}
+@keyframes ln{0%,8%{stroke-dashoffset:100;opacity:1}24%,88%{stroke-dashoffset:0;opacity:1}96%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes an{0%,22%{opacity:0;transform:translateX(-6px)}32%,88%{opacity:1;transform:none}96%,100%{opacity:0}}
+.hl{animation:hl 7s infinite backwards}.ln{stroke-dasharray:100;animation:ln 7s ease-in-out infinite backwards}.an{animation:an 7s ease-out infinite backwards}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="399" height="189" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="24" y="36" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9da7b3">bank policy</text>
+<text x="226" y="36" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9da7b3">answer</text>
+<rect x="24" y="54" width="130" height="8" rx="4" fill="#30363d"/>
+<rect x="24" y="74" width="112" height="8" rx="4" fill="#30363d"/>
+<rect x="24" y="94" width="138" height="8" rx="4" fill="#30363d"/>
+<rect x="24" y="114" width="96" height="8" rx="4" fill="#30363d"/>
+<rect x="24" y="134" width="126" height="8" rx="4" fill="#30363d"/>
+<rect x="24" y="154" width="84" height="8" rx="4" fill="#30363d"/>
+<rect class="hl" x="24" y="74" width="112" height="8" rx="4" fill="#f2c14e" style="animation-delay:0.0s"/>
+<path class="ln" pathLength="100" d="M142 78 C196 78 186 66 220 66" fill="none" stroke="#f2c14e" stroke-width="2" style="animation-delay:0.0s"/>
+<g class="an" style="animation-delay:0.0s"><rect x="226" y="62" width="122" height="8" rx="4" fill="#f0f6fc"/><rect x="226" y="80" width="88" height="8" rx="4" fill="#f0f6fc"/><text x="326" y="89" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#f2c14e">[1]</text></g>
+<rect class="hl" x="24" y="134" width="126" height="8" rx="4" fill="#5cc8b4" style="animation-delay:1.2s"/>
+<path class="ln" pathLength="100" d="M156 138 C196 138 186 122 220 122" fill="none" stroke="#5cc8b4" stroke-width="2" style="animation-delay:1.2s"/>
+<g class="an" style="animation-delay:1.2s"><rect x="226" y="118" width="122" height="8" rx="4" fill="#f0f6fc"/><rect x="226" y="136" width="88" height="8" rx="4" fill="#f0f6fc"/><text x="326" y="145" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#5cc8b4">[2]</text></g>
+</svg>
