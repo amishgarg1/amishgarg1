@@ -102,7 +102,7 @@ function step(dt){
    let Y=b.y+b.vy*h;if(Y<R){Y=R;b.vy=Math.abs(b.vy);beep(180,.03)}
    q=hit(X,Y);if(q){b.vy*=-1;Y=b.y;pop(q,b);if(state!=='play')return}
    b.x=X;b.y=Y;
-   if(b.vy>0&&Y>py()-R&&Y<py()+14&&Math.abs(X-pad.x)<pad.w/2+R){const v=Math.min(Math.hypot(b.vx,b.vy)*1.012,speed()*1.35),left=bricks.filter(q=>q.hp>0);let a=-Math.PI/2+Math.max(-1,Math.min(1,(X-pad.x)/(pad.w/2)))*1.08;if(left.length<6){const z=Math.max(-2.6,Math.min(-.54,Math.atan2(left[0].y-Y,left[0].x+P/2-X)));a+=(z-a)*.6}b.vx=Math.cos(a)*v;b.vy=Math.sin(a)*v;b.y=py()-R;combo=0;beep(240,.05,'triangle',.06)}
+   if(b.vy>0&&Y>py()-R&&Y<py()+14&&Math.abs(X-pad.x)<pad.w/2+R){const v=Math.min(Math.hypot(b.vx,b.vy)*1.012,speed()*1.35),left=bricks.filter(q=>q.hp>0);let a=-Math.PI/2+Math.max(-1,Math.min(1,(X-pad.x)/(pad.w/2)))*1.08;if(left.length<6&&Math.random()<.6){const z=Math.max(-2.6,Math.min(-.54,Math.atan2(left[0].y-Y,left[0].x+P*.4-X)));a=z}b.vx=Math.cos(a)*v;b.vy=Math.sin(a)*v;b.y=py()-R;combo=0;beep(240,.05,'triangle',.06)}
   }
   if(b.y>H+20)balls.splice(balls.indexOf(b),1)}
  for(const d of [...drops]){d.y+=150*dt;if(d.y>py()-8&&d.y<py()+18&&Math.abs(d.x-pad.x)<pad.w/2+22){take(d.k);drops.splice(drops.indexOf(d),1)}else if(d.y>H+20)drops.splice(drops.indexOf(d),1)}
